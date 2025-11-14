@@ -1,5 +1,5 @@
 # iClone Blendshape Renamer (Old → New)
-Blender add-on that renames old iClone/Character Creator blendshape names
+Blender 4.5 add-on that renames old iClone/Character Creator blendshape names
 to the updated profile while avoiding duplicates.
 
 - One-to-one renaming
